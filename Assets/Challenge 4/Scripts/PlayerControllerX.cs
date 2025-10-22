@@ -80,6 +80,7 @@ public class PlayerControllerX : MonoBehaviour
     {
         if (Input.GetKey(KeyCode.Space))
         {
+            Debug.Log("Space Key Was Pressed");
             speedSmoke.Play();
             speed = 4000;
             StartCoroutine(ResetSpeed());

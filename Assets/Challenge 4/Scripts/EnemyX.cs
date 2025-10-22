@@ -41,10 +41,12 @@ public class EnemyX : MonoBehaviour
         if (other.gameObject.name == "Enemy Goal")
         {
             Destroy(gameObject);
+            Debug.Log("You Scored");
         }
         else if (other.gameObject.name == "Player Goal")
         {
             Destroy(gameObject);
+            Debug.Log("You got Scored");
         }
 
     }
